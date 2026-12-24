@@ -10,7 +10,7 @@ I build the internal systems that organisations run on: purchasing, inventory, e
 
 Odoo 18, Python, PostgreSQL, QWeb
 
-Purchase requests, approvals and tenders inside Odoo. Nobody can approve their own request, and sealed bids open only when every committee member enters a passphrase. This one is a case study: the module's code is private, and the encryption is public with tests.
+Purchase requests, approvals and tenders inside Odoo. Nobody can approve their own request, and sealed bids open only when every committee member enters a passphrase. This one is a case study with screenshots and a video. The code is private, and I can walk through it in an interview.
 
 [![Odoo Procurement Portal dashboard](https://raw.githubusercontent.com/RAMEZ-WAEL/odoo-procurement-portal/main/docs/media/05-dashboard.png)](https://github.com/RAMEZ-WAEL/odoo-procurement-portal)
 
