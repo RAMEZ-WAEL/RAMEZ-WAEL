@@ -43,4 +43,4 @@ Projects and a Kanban board for several organisations in one system. Each one se
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ramez-wael-b77b85280) · ramezwael30@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ramezwael) · ramezwael30@gmail.com
