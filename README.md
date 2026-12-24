@@ -6,6 +6,14 @@ I build the internal systems that organisations run on: purchasing, inventory, e
 
 ## Selected work
 
+### [Odoo Procurement Portal](https://github.com/RAMEZ-WAEL/odoo-procurement-portal)
+
+Odoo 18, Python, PostgreSQL, QWeb
+
+Purchase requests, approvals and tenders inside Odoo. Nobody can approve their own request, and sealed bids open only when every committee member enters a passphrase. This one is a case study: the module's code is private, and the encryption is public with tests.
+
+[![Odoo Procurement Portal dashboard](https://raw.githubusercontent.com/RAMEZ-WAEL/odoo-procurement-portal/main/docs/media/05-dashboard.png)](https://github.com/RAMEZ-WAEL/odoo-procurement-portal)
+
 ### [Campus Asset Hub](https://github.com/RAMEZ-WAEL/campus-asset-hub)
 
 Django REST, PostgreSQL, Celery, React
@@ -21,6 +29,14 @@ TypeScript, Fastify, PostgreSQL, React
 Syncs student and staff records from two simulated source systems that fail on purpose. It is safe to re-run, and every failure can be inspected and retried.
 
 [![UniConnect sync run](https://raw.githubusercontent.com/RAMEZ-WAEL/uniconnect/main/docs/screenshots/run-detail.png)](https://github.com/RAMEZ-WAEL/uniconnect)
+
+### [Project Management System](https://github.com/RAMEZ-WAEL/project-management-system)
+
+Django REST, PostgreSQL, React, TypeScript
+
+Projects and a Kanban board for several organisations in one system. Each one sees only its own work, and the audit log can be added to but never edited.
+
+[![Project Management System board](https://raw.githubusercontent.com/RAMEZ-WAEL/project-management-system/main/docs/screenshots/board.png)](https://github.com/RAMEZ-WAEL/project-management-system)
 
 ## How I work
 
