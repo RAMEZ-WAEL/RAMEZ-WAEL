@@ -42,6 +42,10 @@ I build the internal systems that organisations run on: purchasing, inventory, e
 </tr>
 </table>
 
+## Open source
+
+Submitted a fix to the Odoo Community Association: [OCA/purchase-workflow #3367](https://github.com/OCA/purchase-workflow/pull/3367), under review. The order confirmation message on a purchase request showed the planned date in UTC, one day early for users in Türkiye. The fix comes with a test that reproduces the error.
+
 ## How I work
 
 I start from what can go wrong: two people pressing the same button, a step that fails halfway, somebody opening a page that is not theirs. Then I check it with automated tests, CI and written decision records. Every project page lists the bugs that were found, the trade-offs and what is still missing.
