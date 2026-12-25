@@ -1,7 +1,7 @@
 # Hi, I'm Ramez
 
 Junior Odoo and Python backend developer in Ankara, finishing a B.Sc. in Software Engineering in January 2027.
-I build the internal systems that organisations run on: purchasing, inventory, supplier claims, web shop orders, production planning, and the integrations between them.
+I build the internal systems that organisations run on: purchasing, inventory, supplier claims, web shop orders, progress billing, production planning, and the integrations between them.
 
 **Looking for a junior Odoo or Python backend role** in the UAE, Germany or remote. Ready to relocate.
 
@@ -42,21 +42,24 @@ I build the internal systems that organisations run on: purchasing, inventory, s
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/miqdar"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/miqdar/main/docs/images/trace-en-desktop.png" alt="Miqdar"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/miqdar">Miqdar</a></h3>
+<p>A contractor asks for 220,000 and gets 130,000 this month. Explains every step from the site measurement to the native invoice, with the client's review on a phone, in English and Arabic. 145 tests.</p>
+<p><sub>Odoo 20 · Python · PostgreSQL · Owl</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/RAMEZ-WAEL/campus-asset-hub"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/campus-asset-hub/main/docs/screenshots/dashboard.png" alt="Campus Asset Hub"></a>
 <h3><a href="https://github.com/RAMEZ-WAEL/campus-asset-hub">Campus Asset Hub</a></h3>
 <p>Equipment inventory, reservations and loans. The database itself refuses double bookings: of eight parallel requests, one wins. 250 tests.</p>
 <p><sub>Django REST · PostgreSQL · Celery · React</sub></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/RAMEZ-WAEL/project-management-system"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/project-management-system/main/docs/screenshots/board.png" alt="Project Management System"></a>
-<h3><a href="https://github.com/RAMEZ-WAEL/project-management-system">Project Management System</a></h3>
-<p>Kanban boards for several organisations that never see each other. Indexes cut search from 258 ms to 18 ms on 100,600 tasks. 201 tests.</p>
-<p><sub>Django REST · PostgreSQL · React</sub></p>
-</td>
 </tr>
 </table>
 
-**Also:** [UniConnect](https://github.com/RAMEZ-WAEL/uniconnect) syncs records from two simulated systems that fail on purpose. Safe to run again, and every bad record can be inspected and retried. TypeScript, Fastify, PostgreSQL, React. 143 tests.
+**Also**
+
+- [Project Management System](https://github.com/RAMEZ-WAEL/project-management-system): Kanban boards for several organisations that never see each other. Indexes cut search from 258 ms to 18 ms on 100,600 tasks. Django REST, PostgreSQL, React. 201 tests.
+- [UniConnect](https://github.com/RAMEZ-WAEL/uniconnect) syncs records from two simulated systems that fail on purpose. Safe to run again, and every bad record can be inspected and retried. TypeScript, Fastify, PostgreSQL, React. 143 tests.
 
 ## Open source
 
