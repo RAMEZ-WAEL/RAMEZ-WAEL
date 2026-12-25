@@ -1,47 +1,47 @@
 # Hi, I'm Ramez
 
 Junior Odoo and Python backend developer in Ankara, finishing a B.Sc. in Software Engineering in January 2027.
-
 I build the internal systems that organisations run on: purchasing, inventory, equipment lending, and the integrations between them.
+
+**Looking for a junior Odoo or Python backend role** in the UAE, Germany or remote. Ready to relocate.
+
+[LinkedIn](https://www.linkedin.com/in/ramezwael) · [ramezwael30@gmail.com](mailto:ramezwael30@gmail.com)
+
+**Short on time?** For Odoo, open the [Procurement Portal](https://github.com/RAMEZ-WAEL/odoo-procurement-portal). To read code, open [Campus Asset Hub](https://github.com/RAMEZ-WAEL/campus-asset-hub).
 
 ## Selected work
 
-### [Odoo Procurement Portal](https://github.com/RAMEZ-WAEL/odoo-procurement-portal)
-
-Odoo 18, Python, PostgreSQL, QWeb
-
-Purchase requests, approvals and tenders inside Odoo. Nobody can approve their own request, and sealed bids open only when every committee member enters a passphrase. This one is a case study with screenshots and a video. The code is private, and I can walk through it in an interview.
-
-[![Odoo Procurement Portal dashboard](https://raw.githubusercontent.com/RAMEZ-WAEL/odoo-procurement-portal/main/docs/media/05-dashboard.png)](https://github.com/RAMEZ-WAEL/odoo-procurement-portal)
-
-### [Campus Asset Hub](https://github.com/RAMEZ-WAEL/campus-asset-hub)
-
-Django REST, PostgreSQL, Celery, React
-
-Equipment inventory, reservations and loans for university departments. The database itself refuses double bookings, even under parallel requests.
-
-[![Campus Asset Hub dashboard](https://raw.githubusercontent.com/RAMEZ-WAEL/campus-asset-hub/main/docs/screenshots/dashboard.png)](https://github.com/RAMEZ-WAEL/campus-asset-hub)
-
-### [UniConnect](https://github.com/RAMEZ-WAEL/uniconnect)
-
-TypeScript, Fastify, PostgreSQL, React
-
-Syncs student and staff records from two simulated source systems that fail on purpose. It is safe to re-run, and every failure can be inspected and retried.
-
-[![UniConnect sync run](https://raw.githubusercontent.com/RAMEZ-WAEL/uniconnect/main/docs/screenshots/run-detail.png)](https://github.com/RAMEZ-WAEL/uniconnect)
-
-### [Project Management System](https://github.com/RAMEZ-WAEL/project-management-system)
-
-Django REST, PostgreSQL, React, TypeScript
-
-Projects and a Kanban board for several organisations in one system. Each one sees only its own work, and the audit log can be added to but never edited.
-
-[![Project Management System board](https://raw.githubusercontent.com/RAMEZ-WAEL/project-management-system/main/docs/screenshots/board.png)](https://github.com/RAMEZ-WAEL/project-management-system)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/odoo-procurement-portal"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/odoo-procurement-portal/main/docs/media/05-dashboard.png" alt="Odoo Procurement Portal"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/odoo-procurement-portal">Odoo Procurement Portal</a></h3>
+<p>Purchase requests, approvals and tenders inside Odoo. Sealed bids open only when every committee member enters a passphrase. 54 tests. Case study with video, the code is private.</p>
+<p><sub>Odoo 18 · Python · PostgreSQL · QWeb</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/campus-asset-hub"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/campus-asset-hub/main/docs/screenshots/dashboard.png" alt="Campus Asset Hub"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/campus-asset-hub">Campus Asset Hub</a></h3>
+<p>Equipment inventory, reservations and loans. The database itself refuses double bookings: of eight parallel requests, one wins. 250 tests.</p>
+<p><sub>Django REST · PostgreSQL · Celery · React</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/project-management-system"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/project-management-system/main/docs/screenshots/board.png" alt="Project Management System"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/project-management-system">Project Management System</a></h3>
+<p>Kanban boards for several organisations that never see each other. Indexes cut search from 258 ms to 18 ms on 100,600 tasks. 201 tests.</p>
+<p><sub>Django REST · PostgreSQL · React</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/uniconnect"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/uniconnect/main/docs/screenshots/run-detail.png" alt="UniConnect"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/uniconnect">UniConnect</a></h3>
+<p>Syncs records from two simulated systems that fail on purpose. Safe to run again, and every bad record can be inspected and retried. 143 tests.</p>
+<p><sub>TypeScript · Fastify · PostgreSQL · React</sub></p>
+</td>
+</tr>
+</table>
 
 ## How I work
 
-I start from what can go wrong: two people pressing the same button, a step that fails halfway, somebody opening a page that is not theirs. Then I check it with automated tests, CI and written decision records.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ramezwael) · ramezwael30@gmail.com
+I start from what can go wrong: two people pressing the same button, a step that fails halfway, somebody opening a page that is not theirs. Then I check it with automated tests, CI and written decision records. Every project page lists the bugs that were found, the trade-offs and what is still missing.
