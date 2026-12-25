@@ -1,13 +1,13 @@
 # Hi, I'm Ramez
 
 Junior Odoo and Python backend developer in Ankara, finishing a B.Sc. in Software Engineering in January 2027.
-I build the internal systems that organisations run on: purchasing, inventory, equipment lending, and the integrations between them.
+I build the internal systems that organisations run on: purchasing, inventory, supplier claims, production planning, and the integrations between them.
 
 **Looking for a junior Odoo or Python backend role** in the UAE, Germany or remote. Ready to relocate.
 
 [LinkedIn](https://www.linkedin.com/in/ramezwael) · [ramezwael30@gmail.com](mailto:ramezwael30@gmail.com)
 
-**Short on time?** For Odoo, open the [Procurement Portal](https://github.com/RAMEZ-WAEL/odoo-procurement-portal). To read code, open [Campus Asset Hub](https://github.com/RAMEZ-WAEL/campus-asset-hub).
+**Short on time?** For Odoo, open [DockClaim](https://github.com/RAMEZ-WAEL/dockclaim). For Django, open [Campus Asset Hub](https://github.com/RAMEZ-WAEL/campus-asset-hub). To click something, open the [ShiftRescue demo](https://ramez-wael.github.io/shiftrescue/examples/ShiftRescue.html).
 
 ## Selected work
 
@@ -18,6 +18,20 @@ I build the internal systems that organisations run on: purchasing, inventory, e
 <h3><a href="https://github.com/RAMEZ-WAEL/odoo-procurement-portal">Odoo Procurement Portal</a></h3>
 <p>Purchase requests, approvals and tenders inside Odoo. Sealed bids open only when every committee member enters a passphrase. 54 tests. Case study with video, the code is private.</p>
 <p><sub>Odoo 18 · Python · PostgreSQL · QWeb</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/dockclaim"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/dockclaim/main/docs/img/overview.png" alt="DockClaim"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/dockclaim">DockClaim</a></h3>
+<p>Gets money back for goods a supplier billed but delivered short or broken. One approval creates the return and the credit note, and the disputed part of the bill cannot be paid. 196 tests.</p>
+<p><sub>Odoo 19 · Python · PostgreSQL · Owl</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/shiftrescue"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/shiftrescue/main/docs/images/cover.png" alt="ShiftRescue"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/shiftrescue">ShiftRescue</a></h3>
+<p>A machine stops: how many jobs have to move to keep every order on time? Compares recovery plans, and says which one is proven best. <a href="https://ramez-wael.github.io/shiftrescue/examples/ShiftRescue.html">Try it in the browser</a>. 214 tests.</p>
+<p><sub>Odoo 19 · Python · OR-Tools · Owl</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/RAMEZ-WAEL/campus-asset-hub"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/campus-asset-hub/main/docs/screenshots/dashboard.png" alt="Campus Asset Hub"></a>
