@@ -1,7 +1,7 @@
 # Hi, I'm Ramez
 
 Junior Odoo and Python backend developer in Ankara, finishing a B.Sc. in Software Engineering in January 2027.
-I build the internal systems that organisations run on: purchasing, inventory, supplier claims, production planning, and the integrations between them.
+I build the internal systems that organisations run on: purchasing, inventory, supplier claims, web shop orders, production planning, and the integrations between them.
 
 **Looking for a junior Odoo or Python backend role** in the UAE, Germany or remote. Ready to relocate.
 
@@ -28,33 +28,35 @@ I build the internal systems that organisations run on: purchasing, inventory, s
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/RAMEZ-WAEL/orderrelay"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/orderrelay/main/docs/images/recovery-preview.png" alt="OrderRelay"></a>
+<h3><a href="https://github.com/RAMEZ-WAEL/orderrelay">OrderRelay</a></h3>
+<p>Every paid WooCommerce order becomes one Odoo sale, even when messages repeat, come late or get lost. Tested against a real store with killed workers and lost answers. 137 tests.</p>
+<p><sub>Odoo 19 · Python · PostgreSQL · Owl</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/RAMEZ-WAEL/shiftrescue"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/shiftrescue/main/docs/images/cover.png" alt="ShiftRescue"></a>
 <h3><a href="https://github.com/RAMEZ-WAEL/shiftrescue">ShiftRescue</a></h3>
 <p>A machine stops: how many jobs have to move to keep every order on time? Compares recovery plans, and says which one is proven best. <a href="https://ramez-wael.github.io/shiftrescue/examples/ShiftRescue.html">Try it in the browser</a>. 214 tests.</p>
 <p><sub>Odoo 19 · Python · OR-Tools · Owl</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/RAMEZ-WAEL/campus-asset-hub"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/campus-asset-hub/main/docs/screenshots/dashboard.png" alt="Campus Asset Hub"></a>
 <h3><a href="https://github.com/RAMEZ-WAEL/campus-asset-hub">Campus Asset Hub</a></h3>
 <p>Equipment inventory, reservations and loans. The database itself refuses double bookings: of eight parallel requests, one wins. 250 tests.</p>
 <p><sub>Django REST · PostgreSQL · Celery · React</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/RAMEZ-WAEL/project-management-system"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/project-management-system/main/docs/screenshots/board.png" alt="Project Management System"></a>
 <h3><a href="https://github.com/RAMEZ-WAEL/project-management-system">Project Management System</a></h3>
 <p>Kanban boards for several organisations that never see each other. Indexes cut search from 258 ms to 18 ms on 100,600 tasks. 201 tests.</p>
 <p><sub>Django REST · PostgreSQL · React</sub></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/RAMEZ-WAEL/uniconnect"><img src="https://raw.githubusercontent.com/RAMEZ-WAEL/uniconnect/main/docs/screenshots/run-detail.png" alt="UniConnect"></a>
-<h3><a href="https://github.com/RAMEZ-WAEL/uniconnect">UniConnect</a></h3>
-<p>Syncs records from two simulated systems that fail on purpose. Safe to run again, and every bad record can be inspected and retried. 143 tests.</p>
-<p><sub>TypeScript · Fastify · PostgreSQL · React</sub></p>
-</td>
 </tr>
 </table>
+
+**Also:** [UniConnect](https://github.com/RAMEZ-WAEL/uniconnect) syncs records from two simulated systems that fail on purpose. Safe to run again, and every bad record can be inspected and retried. TypeScript, Fastify, PostgreSQL, React. 143 tests.
 
 ## Open source
 
