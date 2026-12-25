@@ -40,6 +40,7 @@ Projects and a Kanban board for several organisations in one system. Each one se
 
 ## How I work
 
+I start from what can go wrong: two people pressing the same button, a step that fails halfway, somebody opening a page that is not theirs. Then I check it with automated tests, CI and written decision records.
 
 ## Contact
 
